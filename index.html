@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#081a19">
+  <title>Uma cartinha para Eduarda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="snow" aria-hidden="true"></canvas>
+
+  <div class="controls">
+    <button class="control" id="snowToggle" type="button" aria-label="Pausar neve">
+      <span class="symbol">❄</span><span id="snowLabel">Neve ligada</span>
+    </button>
+    <button class="control" id="musicToggle" type="button" aria-label="Música de Natal">
+      <span class="symbol">♫</span><span id="musicLabel">Música: em breve</span>
+    </button>
+  </div>
+
+  <main>
+    <section class="scene" aria-label="Cartinha especial">
+      <div class="eyebrow">Correspondência especial do Polo Norte</div>
+      <h1>Uma surpresa de Natal</h1>
+      <p class="subtitle">Algumas palavras encontram o momento certo para chegar.</p>
+
+      <div class="envelope-wrap" id="envelopeWrap">
+        <div class="envelope"></div>
+        <div class="flap" id="flap"></div>
+        <div class="seal" id="seal">P</div>
+      </div>
+
+      <button class="cta" id="openLetter" type="button">Uma cartinha especial para Eduarda</button>
+      <div class="hint">TOQUE NO LACRE PARA ABRIR</div>
+      <div class="bottom-note">Com um pouco de magia, neste Natal.</div>
+    </section>
+
+    <section class="letter-view" id="letterView" aria-label="Carta de Natal para Eduarda">
+      <article class="paper">
+        <header class="paper-top">
+          <div class="star">✧ &nbsp; ✦ &nbsp; ✧</div>
+          <h2 class="letter-title">Uma carta para você</h2>
+        </header>
+
+        <div class="letter-body" id="letterBody">
+          <p class="greeting">Eduarda,</p>
+          <p>Há muitos anos nossos caminhos já se cruzavam, mas a gente só foi tomar jeito mesmo em <strong>31 de agosto de 2021</strong> — quando o nosso primeiro "rolê" oficial foi uma fila de posto de saúde para tomar a segunda dose da vacina. Todo mundo começa com jantar à luz de velas, e a gente começou com álcool em gel e cartão do SUS. Chique demais!</p>
+          <p>Em 2024, a nossa caminhada deu aquela pausa estratégica (acho que o algoritmo do destino resolveu dar uma travada). Mas, como toda boa história, há pouco mais de um ano voltamos a nos cruzar — porque, convenhamos, a gente é ótimo em reencontros e não esquece aquele dia icônico.</p>
+          <p>Neste Natal, o espírito de cuidado, união e recomeço bateu mais forte. Por isso, já vou logo avisando: assim como naquele 31 de agosto, o meu convite continua sendo o de irmos juntos... e dessa vez <strong>não vamos esperar abrir campanha de vacinação contra mpox</strong>, nem esperar você <strong>tirar título de cidadã caruaruense</strong>, para transformar cada lembrança em novos capítulos ao seu lado!</p>
+          <p>Que este Natal seja o início de um tempo cheio de luz, paz, afeto, muitas risadas e zero filas de posto. <strong>Feliz Natal, Eduarda!</strong></p>
+        </div>
+
+        <div class="signature-label">Com carinho,</div>
+        <div class="signature"><strong>Paulinho</strong></div>
+        <div class="gold-line"></div>
+        <footer class="closing">Natal 2026 • Uma história que continua</footer>
+      </article>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/script.js" defer></script>
+</body>
+</html>
